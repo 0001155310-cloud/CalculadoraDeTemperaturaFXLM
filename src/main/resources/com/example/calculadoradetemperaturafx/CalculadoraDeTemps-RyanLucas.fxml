@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="background-anchor-pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="390.0" prefWidth="364.0" style="-fx-background-color: cream;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.calculadoradetemperaturafx.CalculadoraTempController">
+   <children>
+      <Pane id="bg-pane-text-CalculadoraDeTemperaturas" layoutY="-1.0" opacity="0.56" prefHeight="73.0" prefWidth="364.0" style="-fx-background-color: linear-gradient( to right, red 0%, navy 100%);">
+         <children>
+            <Text id="text-CalculadoraDeTemperaturas" fill="WHITE" layoutX="35.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Calculadora De Temperaturas">
+               <font>
+                  <Font name="Corbel Bold" size="23.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Button fx:id="btnCalcular" layoutX="43.0" layoutY="308.0" mnemonicParsing="false" onAction="#calcular" prefHeight="45.0" prefWidth="95.0" style="-fx-background-color: seagreen; -fx-background-radius: 30;" styleClass="btn-Calcular" text="Calcular" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+      <Button id="btn-limpar" fx:id="btnLimpar" layoutX="156.0" layoutY="246.0" mnemonicParsing="false" onAction="#Limpar" prefHeight="25.0" prefWidth="108.0" style="-fx-background-color: lightcoral; -fx-background-radius: 30;" styleClass="btn-Calcular" text="Limpar" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <TextField id="text-field-Digite-a-temperatura-aqui-..." fx:id="txtfieldTempInicial" focusTraversable="false" layoutX="137.0" layoutY="97.0" prefHeight="30.0" prefWidth="186.0" promptText="Digite a temperatura aqui..." style="-fx-background-color: transparent;">
+         <font>
+            <Font size="14.0" />
+         </font></TextField>
+      <Text id="text-Temperatura" layoutX="30.0" layoutY="119.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Temperatura: " wrappingWidth="108.0">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <Text id="text-De" layoutX="82.0" layoutY="180.0" strokeType="OUTSIDE" strokeWidth="0.0" text="De:" wrappingWidth="33.0">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <Text id="text-Para" layoutX="73.0" layoutY="223.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Para:" wrappingWidth="50.0">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <TextField id="text-field-Aguardando-valores..." fx:id="txtfieldTempFinal" layoutX="156.0" layoutY="316.0" prefHeight="25.0" prefWidth="164.0" promptText="Aguardando valores..." style="-fx-prompt-text-fill: seagreen; -fx-text-fill: seagreen; -fx-background-color: transparent;">
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+         <font>
+            <Font size="14.0" />
+         </font></TextField>
+      <Line id="line-under-text-field-Digite--temperatura-aqui-..." endX="74.0" layoutX="243.0" layoutY="127.0" startX="-100.0" stroke="GREY" />
+      <ComboBox id="cmbox-De-selecionar-temp" fx:id="comboDe" layoutX="128.0" layoutY="160.0" prefHeight="27.0" prefWidth="164.0" promptText="Selecione temperatura" style="-fx-background-color: transparent; -fx-border-color: gray; -fx-border-radius: 20;">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ComboBox>
+      <ComboBox id="cmbox-Para-selecionar-temp" fx:id="comboPara" layoutX="128.0" layoutY="203.0" prefHeight="27.0" prefWidth="164.0" promptText="Selecione temperatura" style="-fx-background-color: transparent; -fx-border-color: gray; -fx-border-radius: 20;">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ComboBox>
+      <Line id="line-under-text-field-Aguardando-valores..." endX="63.0" layoutX="256.0" layoutY="343.0" startX="-100.0" stroke="SEAGREEN" />
+   </children>
+</AnchorPane>
